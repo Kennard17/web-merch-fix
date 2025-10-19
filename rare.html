@@ -409,5 +409,21 @@
     </a>
     
   </div>
+
+  <script>
+    const categoryBtn = document.getElementById('categoryBtn');
+    const dropdown = categoryBtn.parentElement;
+
+    categoryBtn.addEventListener('click', () => {
+      dropdown.classList.toggle('show');
+    });
+
+    window.addEventListener('click', (e) => {
+      if (!dropdown.contains(e.target)) {
+        dropdown.classList.remove('show');
+      }
+    });
+  </script>
+
 </body>
 </html>
