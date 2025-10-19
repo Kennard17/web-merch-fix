@@ -5,6 +5,144 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nard Merch's</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fff;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #000;
+      color: white;
+      padding: 10px 40px;
+      border-bottom: 3px solid #d4af37;
+      position: relative;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .logo span {
+      margin-left: 10px;
+      font-family: 'Georgia', serif;
+    }
+
+    .logo-circle {
+      width: 40px;
+      height: 40px;
+      background-color: white;
+      border-radius: 50%;
+    }
+
+    .nav-icons {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 18px;
+      position: relative;
+    }
+
+    .nav-icons a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+
+    .nav-icons a:hover {
+      color: #d4af37;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #000;
+      border: 1px solid #ffffff;
+      border-radius: 8px;
+      min-width: 160px;
+      top: 30px;
+      left: 0;
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 15px;
+      text-decoration: none;
+      display: block;
+      transition: background 0.3s;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #6d6d6d;
+      color: #000;
+    }
+
+    .dropdown.show .dropdown-content {
+      display: block;
+    }
+
+    .product-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding: 40px 80px;
+      justify-items: center;
+    }
+
+    .product-card {
+      border: 2px solid #797979;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+      min-width: 150px;
+      min-height: 150px;
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+      width: 120px;
+      height: auto;
+    }
+
+    .product-card h3 {
+      color: #000000;
+      font-size: 20px;
+      margin: 10px 0 5px 0;
+    }
+
+    .product-card p {
+      color: #000000;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .stars {
+      color: #d4af37;
+      margin-top: 10px;
+    }
+  </style>
 </head>
 <body>
 
