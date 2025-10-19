@@ -225,5 +225,29 @@
     </div>
   </div>
 
+  <script>
+    const minusBtn = document.getElementById('minusBtn');
+    const plusBtn = document.getElementById('plusBtn');
+    const quantityValue = document.getElementById('quantityValue');
+
+    let quantity = 1;
+
+    plusBtn.addEventListener('click', () => {
+      quantity++;
+      quantityValue.textContent = quantity;
+    });
+
+    minusBtn.addEventListener('click', () => {
+      if (quantity > 1) {
+        quantity--;
+        quantityValue.textContent = quantity;
+      }
+    });
+
+    document.querySelector('.checkout-btn').addEventListener('click', () => {
+      alert('Proceeding to checkout for ' + quantity + ' item(s).');
+    });
+  </script>
+
 </body>
 </html>
