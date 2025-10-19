@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nard Merch's</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Times New Roman', serif;
+      background-color: #fff;
+      color: #000;
+    }
+
+    /* Navbar */
+    header {
+      background-color: #000;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      border-bottom: 3px solid #d4af37; /* gold */
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 22px;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    .logo:hover {
+      color: #d4af37;
+    }
+
+    .logo-circle {
+      width: 35px;
+      height: 35px;
+      background-color: white;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .nav-icons i {
+      font-size: 20px;
+      margin-left: 25px;
+      cursor: pointer;
+      color: white;
+      transition: color 0.3s;
+    }
+
+    .nav-icons i:hover {
+      color: #d4af37;
+    }
+
+    /* Product Container */
+    .product-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 60px;
+      padding: 60px 100px;
+    }
+
+    .product-container img {
+      width: 320px;
+      height: auto;
+    }
+
+    .product-details {
+      max-width: 500px;
+    }
+
+    .product-details h1 {
+      font-size: 36px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .product-details p {
+      margin-top: 15px;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    .options {
+      display: flex;
+      align-items: flex-end;
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .option-group {
+      display: flex;
+      flex-direction: column;
+      font-size: 14px;
+    }
+
+    select {
+      margin-top: 5px;
+      padding: 6px 12px;
+      border: 1px solid black;
+      border-radius: 5px;
+      background-color: white;
+      cursor: pointer;
+    }
+
+    .quantity-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .quantity-control button {
+      width: 25px;
+      height: 25px;
+      border: none;
+      background-color: #000;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 50%;
+      transition: background 0.2s;
+    }
+
+    .quantity-control button:hover {
+      background-color: #333;
+    }
+
+    .quantity-control span {
+      font-size: 16px;
+      padding: 0 5px;
+      width: 25px;
+      text-align: center;
+      display: inline-block;
+    }
+
+    .checkout-btn {
+      margin-top: 27px;
+      padding: 10px 20px;
+      background-color: #000;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .checkout-btn:hover {
+      background-color: #d4af37;
+      color: #000;
+    }
+
+    /* Tombol Back */
+    .back-btn {
+      display: inline-block;
+      margin: 40px 100px 0;
+      padding: 10px 20px;
+      background-color: #000;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 14px;
+      transition: all 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #d4af37;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo" onclick="window.location.href='exclusive.html'">
+      <div class="logo-circle"></div>
+      <span>Nard Merch’s</span>
+    </div>
+    <div class="nav-icons">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <i class="fa-solid fa-user"></i>
+    </div>
+  </header>
+
+
+  <a href="exclusive.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back</a>
+
+
+  <div class="product-container">
+    <img src="assets/img/example.webp" alt="Black Hoodie">
+
+    <div class="product-details">
+      <h1>BLACK HOODIE</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>
+
+      <div class="options">
+        <div class="option-group">
+          <label for="size">Size</label>
+          <select id="size">
+            <option>S</option>
+            <option selected>M</option>
+            <option>L</option>
+            <option>XL</option>
+          </select>
+        </div>
+
+        <div class="option-group">
+          <label for="quantity">Quantity</label>
+          <div class="quantity-control">
+            <button id="minusBtn">-</button>
+            <span id="quantityValue">1</span>
+            <button id="plusBtn">+</button>
+          </div>
+        </div>
+
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
